@@ -4,7 +4,7 @@ Windows 11 24H2 以降の x64 PC と Lightroom Classic 16 系が対象です。�
 
 ## 導入
 
-1. [公式リリース](https://github.com/BemenTools/sharpness-compare/releases/tag/v0.1.2-windows-beta.1) から Windows x64 版 ZIP を取得し、PowerShell で `Get-FileHash -Algorithm SHA256 -LiteralPath "ZIPのパス"` を実行し、リリース本文の SHA-256と照合します。値が違う場合は中止してください。一致したら ZIP を展開し、SharpnessCompare フォルダ全体を「ドキュメント」などに保存します。保存先と一時フォルダのパスに `%` と `!` を含めないでください。
+1. [公式リリース](https://github.com/BemenTools/sharpness-compare/releases/tag/v0.1.2-beta.1) から Windows x64 版 ZIP を取得し、PowerShell で `Get-FileHash -Algorithm SHA256 -LiteralPath "ZIPのパス"` を実行し、リリース本文の SHA-256と照合します。値が違う場合は中止してください。一致したら ZIP を展開し、SharpnessCompare フォルダ全体を「ドキュメント」などに保存します。保存先と一時フォルダのパスに `%` と `!` を含めないでください。
 2. 最新の Microsoft Visual C++ v14 再頒布可能パッケージ（x64）が必要です。未導入の場合は [Microsoft の配布ページ](https://learn.microsoft.com/ja-jp/cpp/windows/latest-supported-vc-redist) から x64 版を取得し、インストールします。
 3. Lightroom Classic の「ファイル」→「プラグインマネージャー」で「追加」を押し、`SharpnessCompare.lrplugin` を選びます。「部分鮮明度比較」が有効になったことを確認します。「比較アプリ」からプライバシー通知を開けます。
 
