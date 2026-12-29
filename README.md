@@ -1,4 +1,13 @@
-# 部分鮮明度比較の導入と使い方
+# 部分鮮明度比較 ｜ 無償公開ベータ 0.1.2
+
+Lightroom Classic 16 系で写真の同じ部分を拡大し、ピントの違いを比較できます。
+
+| 対応環境 | ダウンロード | 使い方 |
+| --- | --- | --- |
+| Windows 11 24H2 以降（x64） | [Windows 版](https://github.com/BemenTools/sharpness-compare/releases/tag/v0.1.2-windows-beta.1) | [Windows 導入手順](Windows/README.md) |
+| macOS 15 以降（Apple Silicon） | [Mac 版](https://github.com/BemenTools/sharpness-compare/releases/tag/v0.1.2-beta.1) | 以下の手順 |
+
+## Mac 版の導入と使い方
 
 **0.1.2 無償公開ベータ**　Apple Silicon 搭載 Mac（macOS 15 以降）と Lightroom Classic 16 系が対象です。Python と必要なライブラリを同梱しています。インストール前に [利用許諾](EULA.md) と [プライバシー通知](PRIVACY.md) をお読みください。
 
@@ -6,13 +15,13 @@
 
 ## 導入
 
-1. [公式リリース](https://github.com/BemenTools/sharpness-compare/releases)から macOS arm64 のアプリ ZIP をダウンロードします。ターミナルで `shasum -a 256` と半角スペースを入力し、ZIP をドラッグして Return を押します。表示された値がリリース本文の SHA-256 と一致することを確認してください。異なる場合は中止してください。
+1. [公式リリース](https://github.com/BemenTools/sharpness-compare/releases/tag/v0.1.2-beta.1)から macOS arm64 のアプリ ZIP をダウンロードします。ターミナルで `shasum -a 256` と半角スペースを入力し、ZIP をドラッグして Return を押します。表示された値がリリース本文の SHA-256 と一致することを確認してください。異なる場合は中止してください。
 2. ZIP を展開し、SharpnessCompare フォルダ全体を「アプリケーション」などに移します。すでにインストール済みの場合は「更新と削除」の手順に従ってください。
 3. Lightroom Classic の「ファイル」→「プラグインマネージャー」→「追加」で `SharpnessCompare.lrplugin` を選びます。「部分鮮明度比較」が有効になっていることを確認してください。「比較アプリ」からプライバシー通知を開けます。
 
 ### Mac で初回起動が止まった場合
 
-Lightroom Classic から比較を始めたときに、macOS が開発元や安全性を確認できないと表示した場合は、**警告を閉じてからシステム設定を開きます。** [公式リリース](https://github.com/BemenTools/sharpness-compare/releases)から取得した ZIP の SHA-256 が掲載値と一致していることを確認してください。
+Lightroom Classic から比較を始めたときに、macOS が開発元や安全性を確認できないと表示した場合は、**警告を閉じてからシステム設定を開きます。** [公式リリース](https://github.com/BemenTools/sharpness-compare/releases/tag/v0.1.2-beta.1)から取得した ZIP の SHA-256 が掲載値と一致していることを確認してください。
 
 1. macOS の警告で「完了」または「OK」を押して閉じます。Lightroom Classic に「比較アプリの起動または実行に失敗しました」と表示された場合も「OK」で閉じます。
 2. 画面左上の Apple メニューから「システム設定」→「プライバシーとセキュリティ」を開き、下にスクロールします。
@@ -37,14 +46,14 @@ Finder で `SharpnessCompare.lrplugin` を右クリックし、「パッケー�
 
 ### 同じ場所に上書きして更新する
 
-1. [公式リリース](https://github.com/BemenTools/sharpness-compare/releases)から新版のアプリ ZIP をダウンロードし、導入手順に沿って SHA-256 を確認します。現在の版の ZIP も、元に戻せるよう別の場所に保管しておきます。
+1. [公式リリース](https://github.com/BemenTools/sharpness-compare/releases/tag/v0.1.2-beta.1)から新版のアプリ ZIP をダウンロードし、導入手順に沿って SHA-256 を確認します。現在の版の ZIP も、元に戻せるよう別の場所に保管しておきます。
 2. 比較アプリと Lightroom Classic を終了し、新版の ZIP を「ダウンロード」などインストール先とは別の場所に展開します。
 3. Finder で展開した `SharpnessCompare` フォルダを、旧版のフォルダがある場所に移します。同名フォルダの確認画面で **「置き換える」** を選び、フォルダ全体を上書きします。「結合」を選ぶと旧版のファイルが残ることがあります。
 4. Lightroom Classic を起動し、写真を2枚選んで比較画面が開くことを確認します。保存場所とフォルダ名が同じなら、通常は再登録不要です。プラグインが見つからない場合は、プラグインマネージャーの「追加」で `SharpnessCompare.lrplugin` を選び直してください。
 
 ### 新版が起動しない場合に旧版に戻す
 
-比較アプリと Lightroom Classic を終了します。保管しておいた旧版のアプリ ZIP を展開し、上記の手順で新版のフォルダを旧版に置き換えます。ZIP が手元にない場合は、[公式リリース一覧](https://github.com/BemenTools/sharpness-compare/releases)から以前使っていた版のアプリ ZIP を再ダウンロードし、その版の SHA-256 を確認してください。Lightroom Classic を起動して比較画面が開くことを確認します。
+比較アプリと Lightroom Classic を終了します。保管しておいた旧版のアプリ ZIP を展開し、上記の手順で新版のフォルダを旧版に置き換えます。ZIP が手元にない場合は、[公式リリース一覧](https://github.com/BemenTools/sharpness-compare/releases/tag/v0.1.2-beta.1)から以前使っていた版のアプリ ZIP を再ダウンロードし、その版の SHA-256 を確認してください。Lightroom Classic を起動して比較画面が開くことを確認します。
 
 ### 削除する
 
@@ -56,4 +65,4 @@ Finder で `SharpnessCompare.lrplugin` を右クリックし、「パッケー�
 
 ## 同梱ライブラリ
 
-バージョンと利用許諾文書は `Licenses` フォルダにあります。Qt、PySide6、Shiboken6 は LGPL v3 を利用する構成です。これらのライブラリの変更、交換とそのデバッグに必要なリバースエンジニアリングは許可されます。対応ソースは[配布リリース](https://github.com/BemenTools/sharpness-compare/releases)の同じバージョン・OS 向けの `-sources.zip` から直接取得できます。通常の導入にはアプリの ZIP だけで足ります。[ソースの対応表](SOURCES.md) と交換方法は `Licenses/Qt.md` を参照してください。
+バージョンと利用許諾文書は `Licenses` フォルダにあります。Qt、PySide6、Shiboken6 は LGPL v3 を利用する構成です。これらのライブラリの変更、交換とそのデバッグに必要なリバースエンジニアリングは許可されます。対応ソースは[配布リリース](https://github.com/BemenTools/sharpness-compare/releases/tag/v0.1.2-beta.1)の同じバージョン・OS 向けの `-sources.zip` から直接取得できます。通常の導入にはアプリの ZIP だけで足ります。[ソースの対応表](SOURCES.md) と交換方法は `Licenses/Qt.md` を参照してください。
