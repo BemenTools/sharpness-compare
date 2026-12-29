@@ -12,13 +12,16 @@
 
 ### Mac で初回起動が止まった場合
 
-開発元や公証を確認できないという警告が出た場合は、[公式リリース](https://github.com/BemenTools/sharpness-compare/releases)から取得した ZIP であることと、掲載された SHA-256 との一致を確認してから進めてください。
+Lightroom Classic から比較を始めたときに、macOS が開発元や安全性を確認できないと表示した場合は、**警告を閉じてからシステム設定を開きます。** [公式リリース](https://github.com/BemenTools/sharpness-compare/releases)から取得した ZIP の SHA-256 が掲載値と一致していることを確認してください。
 
-1. Finder で `SharpnessCompare.lrplugin` を右クリックし、「パッケージの内容を表示」から `App/SharpnessCompare.app` を開きます。
-2. macOS が起動を止めたら、「システム設定」→「プライバシーとセキュリティ」を開き、下にスクロールします。
-3. 対象が SharpnessCompare であることを確認し、「このまま開く」→「開く」を押します。比較画面が開いたらアプリを終了し、Lightroom Classic から再度起動します。
+1. macOS の警告で「完了」または「OK」を押して閉じます。Lightroom Classic に「比較アプリの起動または実行に失敗しました」と表示された場合も「OK」で閉じます。
+2. 画面左上の Apple メニューから「システム設定」→「プライバシーとセキュリティ」を開き、下にスクロールします。
+3. 「セキュリティ」に表示された対象が `SharpnessCompare` であることを確認し、「このまま開く」を押します。本人確認を求められたら Mac のパスワードまたは Touch ID で認証し、再度表示される警告で「開く」を押します。
+4. 比較画面が開いたらアプリを終了します。Lightroom Classic で写真を選び、もう一度「選択写真の部分鮮明度を比較…」を実行します。
 
-「このまま開く」が表示されない場合や、破損・マルウェアの警告が出た場合は作業を中止してください。[Apple の手順](https://support.apple.com/ja-jp/102445)
+**「このまま開く」が見当たらない場合**は、Finder で `SharpnessCompare.lrplugin` を右クリックし、「パッケージの内容を表示」→ `App` → `SharpnessCompare.app` をダブルクリックします。警告が出たら手順1からやり直してください。それでもボタンが表示されない場合は作業を中止してください。
+
+破損・マルウェアの警告が出た場合は作業を中止してください。[Apple の手順](https://support.apple.com/ja-jp/102445)
 
 ## Lightroom Classic で比較する
 
